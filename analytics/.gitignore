@@ -1,0 +1,10 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# Data & DuckDB files
+data/
+*.duckdb
+*.duckdb.wal
+*.bak

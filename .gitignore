@@ -13,3 +13,6 @@ data/
 *.duckdb
 *.duckdb.wal
 *.bak
+
+# dbt generated files
+.user.yml
